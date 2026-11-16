@@ -31,7 +31,7 @@ window.SLIDESHOW_STORES = {
   brackenfellhyper:   { name: "Brackenfell Hyper",    code: "BRH", menu: false },
   bronkies:           { name: "Bronkhorstspruit",     code: "BHS", menu: true },
   capegate:           { name: "Cape Gate",            code: "CPG", menu: false },
-  carnival:           { name: "Carnival",             code: "MAC", menu: false },
+  carnival:           { name: "Carnival",             code: "MAC", menu: true },
   centurion:          { name: "Centurion",            code: "CTR", menu: false },
   claremont:          { name: "Claremont",            code: "CLM", menu: false },
   comarocrossing:     { name: "Comaro Crossing",      code: "CCR", menu: false },
