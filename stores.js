@@ -18,6 +18,7 @@ window.SLIDESHOW_STORES = {
   aerocentre:         { name: "Aero Centre",          code: "AEC", menu: false },
   andersonstreet:     { name: "Anderson Street",      code: "ADS", menu: false },
   arbourcrossing:     { name: "Arbour Crossing",      code: "ARC", menu: false },
+  arcadia:            { name: "Arcadia",              code: "ACA", menu: false },
   balfour:            { name: "Balfour Mall",         code: "BFM", menu: false },
   bedworthpark:       { name: "Bedworth Park",        code: "BDW", menu: false },
   bellville:          { name: "Bellville",            code: "BEL", menu: false },
