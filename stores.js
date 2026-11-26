@@ -14,6 +14,20 @@
 window.SLIDESHOW_MENU_FOR_ALL = false;
 window.SLIDESHOW_GOATCOUNTER = "jpcslideshow";
 
+// BLACK FRIDAY: the "Black Friday Weekend Loading" slide shows from now until the end time.
+// The full Black Friday theme switches on and off by itself at start and end (South African time, +02:00).
+// on: false = never show it. To run it longer, change the end date. Screens check every minute.
+window.SLIDESHOW_THEME = {
+  name:  "blackfriday",
+  on:    true,
+  dates: "27 - 29 November 2026",
+  every: 5,   // show the "Black Friday Weekend Loading" slide after every 5 items
+  // line under the price on jewellery screens (<b> = bold). Set to "" to hide it.
+  offer: "Get <b>20% OFF</b> and <b>FREE shipping</b> on all online <b>jewellery.</b>",
+  start: "2026-11-27T00:00:00+02:00",   // Friday 27 Nov, midnight
+  end:   "2026-11-30T00:00:00+02:00"    // runs to the end of Sunday 29 Nov
+};
+
 window.SLIDESHOW_STORES = {
   aerocentre:         { name: "Aero Centre",          code: "AEC", menu: false },
   andersonstreet:     { name: "Anderson Street",      code: "ADS", menu: false },
