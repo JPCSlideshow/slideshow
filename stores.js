@@ -62,7 +62,7 @@ window.SLIDESHOW_STORES = {
   greenstone:         { name: "Greenstone",           code: "GRS", menu: false },
   greyville:          { name: "Greyville",            code: "GVL", menu: false },
   hermanus:           { name: "Hermanus",             code: "HER", menu: false },
-  hillfox:            { name: "Hillfox",              code: "HFX", menu: false },
+  hillfox:            { name: "Hillfox",              code: "HFX", menu: true },
   honeycrest:         { name: "Honey Crest",          code: "HCT", menu: false },
   karenpark:          { name: "Karen Park",           code: "KRP", menu: false },
   kemptonpark:        { name: "Kempton Park",         code: "KTP", menu: false },
