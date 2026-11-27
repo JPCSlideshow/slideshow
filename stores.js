@@ -82,7 +82,7 @@ window.SLIDESHOW_STORES = {
   montague:           { name: "Montague",             code: "MGD", menu: false },
   montana:            { name: "Montana",              code: "MNT", menu: false },
   moreleta:           { name: "Moreleta",             code: "MLS", menu: false },
-  morningglen:        { name: "Morning Glen",         code: "MGL", menu: false },
+  morningglen:        { name: "Morning Glen",         code: "MGL", menu: true },
   nelspruit:          { name: "Nelspruit",            code: "NSP", menu: false },
   newcastle:          { name: "Newcastle",            code: "NWC", menu: false },
   ninapark:           { name: "Nina Park",            code: "NPK", menu: false },
