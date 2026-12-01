@@ -31,7 +31,7 @@ window.SLIDESHOW_THEME = {
 // JEWELLERY STYLE: "luxury" = the dark & gold look of the new website jewellery page, "classic" = the old look.
 // Only the JPC jewellery slides change; the other categories keep their normal look.
 // This line is for all stores. To give one store a different style, add  style: "luxury"  to its line below.
-window.SLIDESHOW_JEWELLERY_STYLE = "classic";
+window.SLIDESHOW_JEWELLERY_STYLE = "luxury";
 window.SLIDESHOW_LUXURY = {
   tagline: "A Little Luxury. A Lot to Love.",   // line under the price ("" = hide)
   every:   6,                                   // brand slide after every 6 items (0 = never)
