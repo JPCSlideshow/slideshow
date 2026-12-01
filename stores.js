@@ -28,6 +28,19 @@ window.SLIDESHOW_THEME = {
   end:   "2026-11-30T00:00:00+02:00"    // runs to the end of Sunday 29 Nov
 };
 
+// JEWELLERY STYLE: "luxury" = the dark & gold look of the new website jewellery page, "classic" = the old look.
+// Only the JPC jewellery slides change; the other categories keep their normal look.
+// This line is for all stores. To give one store a different style, add  style: "luxury"  to its line below.
+window.SLIDESHOW_JEWELLERY_STYLE = "classic";
+window.SLIDESHOW_LUXURY = {
+  tagline: "A Little Luxury. A Lot to Love.",   // line under the price ("" = hide)
+  every:   6,                                   // brand slide after every 6 items (0 = never)
+  kicker:  "Our Collection",
+  title:   "Jewellery",
+  text:    "Discover beautiful gold, diamonds and jewellery worth falling for. From timeless classics to statement pieces, find something special at a price you'll love.",
+  cta:     "Shop online at cashconverters.co.za"
+};
+
 window.SLIDESHOW_STORES = {
   aerocentre:         { name: "Aero Centre",          code: "AEC", menu: false },
   andersonstreet:     { name: "Anderson Street",      code: "ADS", menu: false },
@@ -102,7 +115,7 @@ window.SLIDESHOW_STORES = {
   platinumsquare:     { name: "Platinum Square",      code: "PLA", menu: false },
   president:          { name: "President",            code: "PRS", menu: false },
   promenade:          { name: "Promenade",            code: "PRM", menu: false },
-  queenswood:         { name: "Queenswood",           code: "QWD", menu: true },
+  queenswood:         { name: "Queenswood",           code: "QWD", menu: true, style: "luxury" },
   randburg:           { name: "Randburg",             code: "RDB", menu: false },
   randburgsquare:     { name: "Randburg Square",      code: "RBS", menu: false },
   redruthvillage:     { name: "Redruth Village",      code: "RRV", menu: false },
