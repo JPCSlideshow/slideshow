@@ -57,7 +57,11 @@ window.SLIDESHOW_GOLD = {
   ads: [
     { pre: "Convert your", hi: "<b>gold jewellery</b>", post: "to cash.",        sub: "Top prices paid. <em>All jewellery</em> welcome." },
     { pre: "<b>Cash out</b> your", hi: "<em>gold jewellery</em>", post: "today", sub: "for a <b>great price.</b>" },
-    { pre: "Turn your",    hi: "<b>jewellery</b>",      post: "into <em>cash.</em>", sub: "<b>Visit us</b> today." }
+    { pre: "Turn your",    hi: "<b>jewellery</b>",      post: "into <em>cash.</em>", sub: "<b>Visit us</b> today." },
+    // Payflex: always the ad look (look: "ad"); badge = big text shown instead of a photo; kicker/scrap/ask here replace the gold wording above
+    { look: "ad", kicker: "Shop now, pay later", pre: "We now offer", hi: "<em>Payflex!</em>", post: "",
+      sub: "Enjoy a <b>0% interest</b> payment plan spread over <b>6 weeks or 3 paydays.</b>",
+      scrap: "In store and online.", badge: "0%<small>interest</small>" }
   ]
 };
 
