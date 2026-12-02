@@ -41,6 +41,26 @@ window.SLIDESHOW_LUXURY = {
   cta:     "Shop online at cashconverters.co.za"
 };
 
+// "WE BUY GOLD" SLIDES: shown between the products on every slideshow, after every 7 items.
+// The 3 messages below take turns. look: "ad" = Cash Converters gold ad look, "luxury" = dark & gold jewellery look,
+// "auto" = luxury look on jewellery screens (when the luxury style is on), ad look on the other categories.
+// <em>word</em> = yellow highlight box, <b>word</b> = bold. on: false = hide them.
+window.SLIDESHOW_GOLD = {
+  on:      true,
+  every:   7,
+  look:    "auto",
+  kicker:  "We buy gold",
+  scrap:   "Even scrap &amp; broken gold welcome.",
+  ask:     "Ask our <b>friendly staff</b> for more information.",
+  tagline: "Make Life Happen.",
+  photos:  ["gold-1.jpg", "gold-2.jpg", "gold-3.jpg", "gold-4.jpg", "gold-5.jpg"],   // pictures take turns; add or swap files here
+  ads: [
+    { pre: "Convert your", hi: "<b>gold jewellery</b>", post: "to cash.",        sub: "Top prices paid. <em>All jewellery</em> welcome." },
+    { pre: "<b>Cash out</b> your", hi: "<em>gold jewellery</em>", post: "today", sub: "for a <b>great price.</b>" },
+    { pre: "Turn your",    hi: "<b>jewellery</b>",      post: "into <em>cash.</em>", sub: "<b>Visit us</b> today." }
+  ]
+};
+
 window.SLIDESHOW_STORES = {
   aerocentre:         { name: "Aero Centre",          code: "AEC", menu: false },
   andersonstreet:     { name: "Anderson Street",      code: "ADS", menu: false },
