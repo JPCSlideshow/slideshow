@@ -61,7 +61,9 @@ window.SLIDESHOW_GOLD = {
     // Payflex: always the ad look (look: "ad"); badge = big text shown instead of a photo; kicker/scrap/ask here replace the gold wording above
     { look: "ad", kicker: "Shop now, pay later", pre: "We now offer", hi: "<em>Payflex!</em>", post: "",
       sub: "Enjoy a <b>0% interest</b> payment plan spread over <b>6 weeks or 3 paydays.</b>",
-      scrap: "In store and online.", badge: "0%<small>interest</small>" }
+      scrap: "In store and online.", badge: "0%<small>interest</small>" },
+    // Christmas gifts: the ad picture shown whole, only on the category screens (not jewellery). screens: "all", "jewellery" or "other"
+    { screens: "other", image: "gifts.jpg" }
   ]
 };
 
