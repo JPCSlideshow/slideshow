@@ -148,7 +148,7 @@ window.SLIDESHOW_STORES = {
   richardsbay:        { name: "Richards Bay",         code: "RBY", menu: false },
   rietfontein:        { name: "Rietfontein",          code: "RFN", menu: false },
   silverton:          { name: "Silverton",            code: "SVT", menu: false },
-  somersetwest:       { name: "Somerset West",        code: "SSW", menu: false },
+  somersetwest:       { name: "Somerset West",        code: "SSW", menu: true },
   southgate:          { name: "Southgate",            code: "STG", menu: false },
   springsmall:        { name: "Springs Mall",         code: "SPR", menu: false },
   sunninghill:        { name: "Sunninghill",          code: "SNH", menu: false },
