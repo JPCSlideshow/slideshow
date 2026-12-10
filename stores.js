@@ -166,7 +166,7 @@ window.SLIDESHOW_STORES = {
   welkom:             { name: "Welkom",               code: "WLK", menu: false },
   whiteriver:         { name: "White River",          code: "WHR", menu: false },
   wierdapark:         { name: "Wierda Park",          code: "WDP", menu: false },
-  witbank:            { name: "Witbank",              code: "WBK", menu: false },
+  witbank:            { name: "Witbank",              code: "WBK", menu: true },
   woodmead:           { name: "Woodmead",             code: "WMD", menu: false },
   worcester:          { name: "Worcester",            code: "WOR", menu: true, style: "luxury" },
   wynberg:            { name: "Wynberg",              code: "WBG", menu: false, style: "luxury" }
