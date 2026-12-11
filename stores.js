@@ -163,7 +163,7 @@ window.SLIDESHOW_STORES = {
   walmerpark:         { name: "Walmer Park",          code: "SRS", menu: false },
   waterfallridge:     { name: "Waterfall Ridge",      code: "WFR", menu: false },
   waterkloof:         { name: "Waterkloof",           code: "WKR", menu: true },
-  welkom:             { name: "Welkom",               code: "WLK", menu: false },
+  welkom:             { name: "Welkom",               code: "WLK", menu: true },
   whiteriver:         { name: "White River",          code: "WHR", menu: false },
   wierdapark:         { name: "Wierda Park",          code: "WDP", menu: false },
   witbank:            { name: "Witbank",              code: "WBK", menu: true },
