@@ -63,7 +63,9 @@ window.SLIDESHOW_GOLD = {
       sub: "Enjoy a <b>0% interest</b> payment plan spread over <b>6 weeks or 3 paydays.</b>",
       scrap: "In store and online.", badge: "0%<small>interest</small>" },
     // Christmas gifts: the ad picture shown whole, only on the category screens (not jewellery). screens: "all", "jewellery" or "other"
-    { screens: "other", image: "gifts.jpg" }
+    { screens: "other", image: "gifts.jpg" },
+    // "A moment worth gold" proposal ad: the picture shown whole, only on the jewellery screens
+    { screens: "jewellery", image: "proposal.jpg" }
   ]
 };
 
