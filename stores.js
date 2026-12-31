@@ -62,10 +62,12 @@ window.SLIDESHOW_GOLD = {
     { look: "ad", kicker: "Shop now, pay later", pre: "We now offer", hi: "<em>Payflex!</em>", post: "",
       sub: "Enjoy a <b>0% interest</b> payment plan spread over <b>6 weeks or 3 paydays.</b>",
       scrap: "In store and online.", badge: "0%<small>interest</small>" },
-    // Christmas gifts: the ad picture shown whole, only on the category screens (not jewellery). screens: "all", "jewellery" or "other"
-    { screens: "other", image: "gifts.jpg" },
-    // "A moment worth gold" proposal ad: the picture shown whole, only on the jewellery screens
-    { screens: "jewellery", image: "proposal.jpg" }
+    // Picture ads: shown whole. screens: "all", "jewellery" or "other" (category screens only)
+    // "A moment worth gold" proposal ad, only on the jewellery screens
+    { screens: "jewellery", image: "proposal.jpg" },
+    // "Make every entrance golden" ad, only on the jewellery screens.
+    // bands: false = the picture already has its own "Make Life Happen" band and logo, so none are added
+    { screens: "jewellery", image: "golden.jpg", bands: false }
   ]
 };
 
