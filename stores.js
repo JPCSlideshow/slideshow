@@ -67,7 +67,9 @@ window.SLIDESHOW_GOLD = {
     { screens: "jewellery", image: "proposal.jpg" },
     // "Make every entrance golden" ad, only on the jewellery screens.
     // bands: false = the picture already has its own "Make Life Happen" band and logo, so none are added
-    { screens: "jewellery", image: "golden.jpg", bands: false }
+    { screens: "jewellery", image: "golden.jpg", bands: false },
+    // "Big plans for 2027?" New Year ad, on all screens (jewellery and categories); has its own band and logo
+    { screens: "all", image: "newyear2027.jpg", bands: false }
   ]
 };
 
